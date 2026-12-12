@@ -1,5 +1,3 @@
-# Hi, I'm Arthur Dommange
-
 Robotics engineering student at [Polytech Nice Sophia](https://polytech.univ-cotedazur.fr/), France. I like building real machines end to end: parametric CAD, 3D printing, electronics and the embedded code that makes them move, with a focus on drones.
 
 - Currently building a **tilt-rotor VTOL drone** (V-22 style) with my lab partner, from the CAD of the tilting nacelles to the thrust test bench
